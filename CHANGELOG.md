@@ -2,6 +2,13 @@
 
 All notable changes to this package are listed here. The project follows [Semantic Versioning](https://semver.org/); before 1.0, breaking changes bump the minor version.
 
+## [0.3.3](https://github.com/inurun/vite-plugin-hyperframes-jsx/compare/v0.3.2...v0.3.3) (2026-11-29)
+
+
+### Compatibility
+
+* checked with HyperFrames 0.9.101 ([52b61d1](https://github.com/inurun/vite-plugin-hyperframes-jsx/commit/52b61d1cb0ad4bdadab7415fbf6a90366b84aa0b)), closes [#24](https://github.com/inurun/vite-plugin-hyperframes-jsx/issues/24)
+
 ## [0.3.2](https://github.com/inurun/vite-plugin-hyperframes-jsx/compare/v0.3.1...v0.3.2) (2026-11-21)
 
 
