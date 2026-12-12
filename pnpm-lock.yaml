@@ -254,8 +254,8 @@ importers:
         version: link:../..
     devDependencies:
       hyperframes:
-        specifier: 0.10.11
-        version: 0.10.11(@types/node@26.6.12)(supports-color@7.2.0)
+        specifier: 0.10.33
+        version: 0.10.33(@types/node@26.6.12)(supports-color@7.2.0)
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -1542,8 +1542,8 @@ packages:
   hookable@6.1.2:
     resolution: {integrity: sha512-+abwxtiEA52GCVIsQqut3S/uKTbUwYIp4Pe/vv+6py5XiXBCqMZHg6pA6Y5qhgLSEys0/cYuPbO0z1QFj5ZCmg==}
 
-  hyperframes@0.10.11:
-    resolution: {integrity: sha512-qetwKGWYCGI9kQIlzG8f9qZBzKq3oyjZK3clk4jD7sGMFisr6sBqF44ubOgFzBCkJHkeDPM2o2rIFbm1zZsjuA==}
+  hyperframes@0.10.33:
+    resolution: {integrity: sha512-95wZggvuCq4ioHL/ytTIfw+qAC7vvXbUm0h1kjJ2qZnIPKb9yBzEmUMnugmi9uR6DfGAqn0DApNvu8CHc7YpNA==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -2972,7 +2972,7 @@ snapshots:
 
   hookable@6.1.2: {}
 
-  hyperframes@0.10.11(@types/node@26.6.12)(supports-color@7.2.0):
+  hyperframes@0.10.33(@types/node@26.6.12)(supports-color@7.2.0):
     dependencies:
       '@hono/node-server': 2.1.9(hono@4.13.19)
       '@puppeteer/browsers': 3.3.0(yauzl@3.4.0)
