@@ -13,8 +13,8 @@
     "@inurun/vite-plugin-hyperframes-jsx": "workspace:*"
   },
   "devDependencies": {
-    "hyperframes": "0.10.46",
+    "hyperframes": "0.10.70",
     "typescript": "7.1.2",
-    "vite": "8.4.4"
+    "vite": "8.4.6"
   }
 }
