@@ -254,8 +254,8 @@ importers:
         version: link:../..
     devDependencies:
       hyperframes:
-        specifier: 0.10.46
-        version: 0.10.46(@types/node@26.6.12)(supports-color@7.2.0)
+        specifier: 0.10.70
+        version: 0.10.70(@types/node@26.6.12)(supports-color@7.2.0)
       typescript:
         specifier: 7.1.2
         version: 7.1.2
@@ -1242,6 +1242,10 @@ packages:
   brotli@1.3.3:
     resolution: {integrity: sha512-oTKjJdShmDuGW94SyyaoQvAjf30dZaHnjJ8uAF+u2/vGJkJbJPJAT1gDiOJP5v1Zb6f9KEyW/1HpuaWIXtGHPg==}
 
+  buffer-crc32@1.0.0:
+    resolution: {integrity: sha512-Db1SbgBS/fg/392AblrMJk97KggmvYhr4pB5ZIMTWtaivCPMWLkmb7m21cJvpvgK+J3nsU2CmmixNBZx4vFj/w==}
+    engines: {node: '>=8.0.0'}
+
   buffer-image-size@0.6.4:
     resolution: {integrity: sha512-nEh+kZOPY1w+gcCMobZ6ETUp9WfibndnosbpwB1iJk/8Gt5ZF2bhS6+B6bPYz424KtwsR6Rflc3tCz1/ghX2dQ==}
     engines: {node: '>=4.0'}
@@ -1454,8 +1458,8 @@ packages:
   hookable@6.1.2:
     resolution: {integrity: sha512-+abwxtiEA52GCVIsQqut3S/uKTbUwYIp4Pe/vv+6py5XiXBCqMZHg6pA6Y5qhgLSEys0/cYuPbO0z1QFj5ZCmg==}
 
-  hyperframes@0.10.46:
-    resolution: {integrity: sha512-MckyJzFvTk4r31/O9+Uq3+yNmQAzLgqvEFimCzM8C/SnCeM3lNn29l5Xgt/aMj4Cwa0pUjfi4kV4tp9bU9xTuw==}
+  hyperframes@0.10.70:
+    resolution: {integrity: sha512-ZJGNdCHv1d8ppdhaXzxbUwag8iMOoqe8W+DOPSaQr/JZgsRle1a7KOXrSpzgYoQzDu0OqWiJag1e+N+qiaTGXg==}
     engines: {node: '>=22.19.0'}
     hasBin: true
 
@@ -2043,6 +2047,9 @@ packages:
     resolution: {integrity: sha512-jIH9yLR9wqr0wOS0TpBvo/g/2UgZH5qePVbjgRliiF0BYvOZyaBknKsF+x9Iht0O6sqgnB93rCICdOZFecJuDw==}
     engines: {node: '>=12'}
 
+  yazl@3.3.1:
+    resolution: {integrity: sha512-BbETDVWG+VcMUle37k5Fqp//7SDOK2/1+T7X8TD96M3D9G8jK5VLUdQVdVjGi8im7FGkazX7kk5hkU8X4L5Bng==}
+
   yuku@0.30.2:
     resolution: {integrity: sha512-kKeUUOX5Y8a0Yl21BVoNQKn0peozBH9TNmu2Y/8JR6ZaHwB4oMwhGq2MPbyvXt/ikIs0cSJo6BB8UATceEKW6A==}
     engines: {node: '>=16.4.0'}
@@ -2621,6 +2628,8 @@ snapshots:
     dependencies:
       base64-js: 1.5.1
 
+  buffer-crc32@1.0.0: {}
+
   buffer-image-size@0.6.4:
     dependencies:
       '@types/node': 26.6.12
@@ -2826,7 +2835,7 @@ snapshots:
 
   hookable@6.1.2: {}
 
-  hyperframes@0.10.46(@types/node@26.6.12)(supports-color@7.2.0):
+  hyperframes@0.10.70(@types/node@26.6.12)(supports-color@7.2.0):
     dependencies:
       '@hono/node-server': 2.2.0(hono@4.13.28)
       '@puppeteer/browsers': 3.3.3(yauzl@3.4.0)
@@ -2846,6 +2855,7 @@ snapshots:
       puppeteer-core: 25.19.0(yauzl@3.4.0)
       undici: 8.13.0
       yauzl: 3.4.0
+      yazl: 3.3.1
     optionalDependencies:
       sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
@@ -3387,6 +3397,10 @@ snapshots:
   yauzl@3.4.0:
     dependencies:
       pend: 1.2.0
+
+  yazl@3.3.1:
+    dependencies:
+      buffer-crc32: 1.0.0
 
   yuku@0.30.2:
     optionalDependencies:
